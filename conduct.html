@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Larytech Solution | Next-Gen Tech Innovation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation Bar - Larytech Solution Rebranded -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="images/LarryTech.png" alt="Larytech Solution" class="logo">
+                <h1>Larytech Solution</h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="conduct.html">Contact</a></li>
+                <li><a href="Services.html">Services</a></li>
+                <li><a href="privacy.html">Privacy</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header - Larytech Brand -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Larytech</h1>
+            <p>Connect with our team of innovators — we're here to power your digital journey</p>
+        </div>
+    </section>
+
+    <!-- Contact Information Section (Larytech details updated) -->
+    <section class="contact-info-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3>Innovation Hub</h3>
+                    <p>5th Floor, Kalson Towers<br>Parklands Road, Westlands<br>Nairobi, Kenya</p>
+                    <a href="https://maps.google.com" target="_blank" class="contact-link">Get Directions <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                    <h3>Call & Support</h3>
+                    <p>Main: +254 712193413<br>Tech Support: +254 700276320</p>
+                    <a href="tel:+254797579256" class="contact-link">Call Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <h3>Email Us</h3>
+                    <p>Sales: hello@larytech.com<br>Support: support@larytech.com<br>Partners: partner@larytech.com</p>
+                    <a href="mailto:hello@larytech.com" class="contact-link">Send Email <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                    <h3>Working Hours</h3>
+                    <p>Mon - Fri: 9:00 AM - 6:00 PM<br>Sat: 10:00 AM - 2:00 PM<br>Sun & Public Holidays: Closed</p>
+                    <p class="note">*Emergency support available 24/7 for premium clients</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map and Contact Form Section (Rebranded to Larytech) -->
+    <section class="contact-main">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Form - Larytech Style (Updated to match send_contact.php) -->
+<div class="contact-form-container">
+    <h2>Let's Start a Conversation</h2>
+    
+    <form id="mainContactForm" class="contact-form-detailed" action="send_contact.php" method="POST" enctype="multipart/form-data">
+        <div class="form-row">
+            <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" required placeholder="e.g., Alex">
+            </div>
+            <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" required placeholder="e.g., Mwangi">
+            </div>
+        </div>
+        
+        <div class="form-group">
+            <label for="contactEmail">Email Address *</label>
+            <input type="email" id="contactEmail" name="email" required placeholder="hello@example.com">
+        </div>
+        
+        <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+254 7XX XXX XXX">
+        </div>
+        
+        <div class="form-group">
+            <label for="subject">Inquiry Type *</label>
+            <select id="subject" name="subject" required>
+                <option value="">Select an option</option>
+                <option value="consulting">Digital Consulting</option>
+                <option value="development">Software Development</option>
+                <option value="partnership">Partnership Opportunity</option>
+                <option value="support">Technical Support</option>
+                <option value="feedback">Feedback</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label for="message">Message / Project Details *</label>
+            <textarea id="message" name="message" rows="6" required placeholder="Tell us about your needs..."></textarea>
+        </div>
+        
+        <div class="form-group">
+            <label class="checkbox-label">
+                <input type="checkbox" name="consent" value="yes" required>
+                I consent to Larytech Solution processing my data to respond to my inquiry and agree to the <a href="privacy.html" style="color: #6d28d9;">privacy policy</a>.
+            </label>
+        </div>
+        
+        <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fas fa-paper-plane"></i></button>
+    </form>
+</div>
+                <!-- Map Container (Location remains same, but brand statement updated) -->
+                <div class="map-container">
+                    <h2>Find Our Tech HQ</h2>
+                    <div class="map">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.846296276531!2d36.821234!3d-1.264872!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f173c0b0d0e5b%3A0x8f5c5b5c5b5c5b!2sKalson%20Towers!5e0!3m2!1sen!2ske!4v1620000000000!5m2!1sen!2ske" 
+                            width="100%" 
+                            height="350" 
+                            style="border:0; border-radius: 28px;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                    <div class="map-address" style="margin-top: 1rem;">
+                        <p><i class="fas fa-map-pin" style="color:#6d28d9;"></i> Kalson Towers, Parklands Road, Nairobi — Larytech Solution Head Office</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section - Updated with tech/partnership Q&A -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-question">How can my business partner with Larytech? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>We partner with tech firms, startups, and enterprises. Reach out via our partnership form, and our team will guide you through onboarding, revenue-share models, and co-innovation opportunities.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What technologies do you specialize in? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>We specialize in React, Flutter, Python, AI/ML, Cloud (AWS/Azure), blockchain consulting, and full-stack enterprise solutions. Our team tailors the stack to your project goals.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What is the typical timeline for a custom software project? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Timeline varies based on complexity. A typical MVP takes 6–12 weeks, while enterprise platforms may take 4–6 months. We follow agile sprints with transparent milestones.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Do you offer ongoing tech support and maintenance? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Absolutely! All our solutions include a support retainer option with 24/7 monitoring, security updates, and feature enhancements as needed. SLA-based packages available.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter - Larytech Stay Updated -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h3>Subscribe to Larytech Insights</h3>
+                <p>Get expert tech insights, case studies, and exclusive early access to new tools.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe →</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - Larytech Solution Brand -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="images/ScreenLogo1.png" alt="Larytech Solution" class="footer-logo" onerror="this.src='https://placehold.co/100x40?text=Larytech'">
+                    <p>Larytech Solution — Building tomorrow’s digital ecosystems with integrity, innovation, and impact.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="index.html#membership">Partnership</a></li>
+                        <li><a href="conduct.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Client Portal</a></li>
+                        <li><a href="#">Project Estimator</a></li>
+                        <li><a href="#">Whitepapers</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +254 712193413</li>
+                        <li><i class="fas fa-envelope"></i> hello@larytech.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 5th Floor, Kalson Towers, Nairobi</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Larytech Solution. All rights reserved. | Fueling digital transformation in Africa</p>
+                <p>Innovative technology & consulting partner</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" title="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Mobile Hamburger Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Back to Top visibility
+        const backBtn = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backBtn.style.display = 'flex';
+            } else {
+                backBtn.style.display = 'none';
+            }
+        });
+        backBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // FAQ Accordion functionality
+        const faqButtons = document.querySelectorAll('.faq-question');
+        faqButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const faqItem = button.parentElement;
+                faqItem.classList.toggle('active');
+                const icon = button.querySelector('i');
+                if (faqItem.classList.contains('active')) {
+                    icon.classList.remove('fa-chevron-down');
+                    icon.classList.add('fa-chevron-up');
+                } else {
+                    icon.classList.remove('fa-chevron-up');
+                    icon.classList.add('fa-chevron-down');
+                }
+            });
+        });
+
+        // Simple form submission alert (prevent actual submit for demo)
+        const contactForm = document.getElementById('mainContactForm');
+        if(contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for reaching out to Larytech Solution! Our team will get back to you within 24 hours.');
+                contactForm.reset();
+            });
+        }
+        const newsletterForms = document.querySelectorAll('.newsletter-form');
+        newsletterForms.forEach(form => {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Thanks for subscribing to Larytech insights!');
+                form.reset();
+            });
+        });
+    </script>
+</body>
+</html>

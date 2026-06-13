@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Larytech Solution | Next-Gen Tech & Business Solutions</title>
+     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar - Larytech Solution -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <img src="images/LarryTech.png" alt="Larytech Solution" class="logo">
+                <h1>Larytech Solution</h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="#membership">Partnership</a></li>
+                <li><a href="conduct.html">Contact</a></li>
+                <li><a href="Services.html">Services</a></li>
+                <li><a href="privacy.html">Privacy</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+     <!-- Page Header HTML - Following the exact pattern you requested -->
+     <div class="animated-header" style="position: relative; background-image: url('./images/LarryTech.png'); background-size: cover; background-position: center center; background-repeat: no-repeat; min-height: 600px; width: 100%; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+    
+    <!-- Slideshow Background Images Container -->
+    <div id="slideshowContainer" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 0;">
+        <!-- Slide 1: Mission -->
+        <div class="slide-bg" data-slide="0" style="background-image: url('./images/coding.jfif'); background-size: cover; background-position: center center; background-repeat: no-repeat; width: 100%; height: 100%; position: absolute; top: 0; left: 0; opacity: 0; transition: opacity 1s ease-in-out;"></div>
+        <!-- Slide 2: Vision -->
+        <div class="slide-bg" data-slide="1" style="background-image: url('./images/solution.jfif'); background-size: cover; background-position: center center; background-repeat: no-repeat; width: 100%; height: 100%; position: absolute; top: 0; left: 0; opacity: 0; transition: opacity 1s ease-in-out;"></div>
+        <!-- Slide 3: Motto -->
+        <div class="slide-bg" data-slide="2" style="background-image: url('./images/techsolution.jfif'); background-size: cover; background-position: center center; background-repeat: no-repeat; width: 100%; height: 100%; position: absolute; top: 0; left: 0; opacity: 0; transition: opacity 1s ease-in-out;"></div>
+        <!-- Slide 4: What We Offer -->
+        <div class="slide-bg" data-slide="3" style="background-image: url('./images/coding.jfif'); background-size: cover; background-position: center center; background-repeat: no-repeat; width: 100%; height: 100%; position: absolute; top: 0; left: 0; opacity: 0; transition: opacity 1s ease-in-out;"></div>
+    </div>
+    
+    <!-- Dark Overlay -->
+    <div class="overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;  z-index: 1;"></div>
+    
+    <!-- Dynamic Content that changes with each slide -->
+    <div id="dynamicContent" style="position: relative; z-index: 2; padding: 40px; border-radius: 24px; max-width: 800px; margin: 20px; text-align: center; transition: all 0.5s ease; background: rgba(0, 0, 0, 0.3); backdrop-filter: blur(8px);">
+        <h4 id="contentTitle" style="color: white; font-size: 2.8rem; margin-bottom: 20px; font-weight: 700;">Our Mission</h4>
+        <p id="contentText" style="color: white; font-size: 1.1rem; line-height: 1.7;">To deliver innovative, reliable, and affordable technology solutions that empower businesses, cooperatives, and organizations to achieve digital excellence and operational success across Africa.</p>
+    </div>
+    
+    <!-- Navigation Dots -->
+    <div class="nav-dots" style="position: absolute; bottom: 30px; left: 0; right: 0; z-index: 3; display: flex; justify-content: center; gap: 14px;">
+        <div class="nav-dot" onclick="goToSlide(0)" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,0.5); cursor: pointer; transition: all 0.3s;"></div>
+        <div class="nav-dot" onclick="goToSlide(1)" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,0.5); cursor: pointer; transition: all 0.3s;"></div>
+        <div class="nav-dot" onclick="goToSlide(2)" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,0.5); cursor: pointer; transition: all 0.3s;"></div>
+        <div class="nav-dot" onclick="goToSlide(3)" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,255,255,0.5); cursor: pointer; transition: all 0.3s;"></div>
+    </div>
+</div>
+
+    <!-- Quick Stats Section - Updated figures to reflect tech brand -->
+    <section class="stats">
+        <div class="container">
+            <div class="stat-grid">
+                <div class="stat-card">
+                    <i class="fas fa-code stat-icon"></i>
+                    <h3>150+</h3>
+                    <p>Projects Delivered</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-chart-line stat-icon"></i>
+                    <h3>98%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-user-tie stat-icon"></i>
+                    <h3>50+</h3>
+                    <p>Tech Experts</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-globe stat-icon"></i>
+                    <h3>12+</h3>
+                    <p>Global Partners</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section - rebranded tech offerings -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Core Solutions</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                    <h3>Cloud & DevOps</h3>
+                    <p>Scalable cloud infrastructure, CI/CD pipelines, and Kubernetes orchestration for modern enterprises.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>App Development</h3>
+                    <p>Cross-platform mobile & web apps built with React, Flutter & AI-driven interfaces.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-database"></i></div>
+                    <h3>Data Analytics</h3>
+                    <p>Turn raw data into actionable insights using ML models and real-time dashboards.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Cybersecurity</h3>
+                    <p>Enterprise-grade security audits, penetration testing, and zero-trust frameworks.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                    <h3>IT Consulting</h3>
+                    <p>Strategic advisory and digital transformation roadmaps tailored to your business.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-headset"></i></div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock managed IT services and helpdesk with SLA guarantees.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Section - Larytech Partner Program -->
+    <section class="membership" id="membership">
+        <div class="container">
+            <h2 class="section-title">Partner With Larytech</h2>
+            <div class="membership-content">
+                <div class="membership-card">
+                    <h3>Become a Partner</h3>
+                    <ul class="membership-list">
+                        <li><i class="fas fa-user-check"></i> Tech startups, freelancers & enterprises</li>
+                        <li><i class="fas fa-calendar-alt"></i> Minimum 1 year of industry experience</li>
+                        <li><i class="fas fa-star"></i> Shared vision for innovation & ethics</li>
+                        <li><i class="fas fa-money-bill"></i> Onboarding fee: Ksh 2,500</li>
+                        <li><i class="fas fa-coins"></i> Annual collaboration membership</li>
+                    </ul>
+                    <a href="javascript:void(0);" class="btn btn-primary btn-block" onclick="openForm()">Apply for Partnership</a>
+                </div>
+                <div class="membership-card">
+                    <h3>Partner Benefits</h3>
+                    <ul class="membership-list">
+                        <li><i class="fas fa-vote-yea"></i> Access to exclusive tech events</li>
+                        <li><i class="fas fa-user-tie"></i> Priority project allocation</li>
+                        <li><i class="fas fa-hand-holding-heart"></i> Revenue share & referral bonuses</li>
+                        <li><i class="fas fa-file-alt"></i> Resource library & APIs access</li>
+                        <li><i class="fas fa-dividend"></i> Co-marketing & growth support</li>
+                    </ul>
+                    <a href="#" class="btn btn-secondary btn-block">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Partnership Application  (unchanged structure but text updated)-->
+    <section class="membership">
+        <div id="membershipModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeForm()">&times;</span>
+                <h2>Larytech Solution Partnership Application</h2>
+                <form action="send_application.php" method="POST" enctype="multipart/form-data" id="membershipForm">
+                    <div class="form-group">
+                        <label for="member_name">Full Name *</label>
+                        <input type="text" id="member_name" name="member_name" required placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="id_number">ID/Passport *</label>
+                        <input type="text" id="id_number" name="id_number" required placeholder="National ID / Business Reg">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="e.g., 0712345678">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="passport">Profile Photo *</label>
+                        <input type="file" id="passport" name="passport" accept="image/*" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="next_of_kin">Emergency Contact *</label>
+                        <input type="text" id="next_of_kin" name="next_of_kin" required placeholder="Next of kin full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Physical/Business Address *</label>
+                        <textarea id="address" name="address" rows="3" required placeholder="Street, City, Country"></textarea>
+                    </div>
+                    <div class="form-group consent-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="consent" id="consent" required>
+                            <span>I agree to partner with Larytech Solution and abide by collaboration policies.</span>
+                        </label>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary btn-block">Submit Application</button>
+                    </div>
+                    <div class="form-note"><small>* All fields are required</small></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section - Larytech core principles -->
+    <section class="values">
+        <div class="container">
+            <h2 class="section-title">Our Core Values</h2>
+            <div class="values-grid">
+                <div class="value-item"><i class="fas fa-rocket"></i><h4>Agility</h4></div>
+                <div class="value-item"><i class="fas fa-handshake"></i><h4>Integrity</h4></div>
+                <div class="value-item"><i class="fas fa-brain"></i><h4>Innovation</h4></div>
+                <div class="value-item"><i class="fas fa-users"></i><h4>Collaboration</h4></div>
+                <div class="value-item"><i class="fas fa-chart-simple"></i><h4>Excellence</h4></div>
+                <div class="value-item"><i class="fas fa-globe"></i><h4>Sustainability</h4></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Section - renamed to Larytech management team (same images, rebranded titles) -->
+    <section class="leadership">
+        <div class="container">
+            <h2 class="section-title">Leadership & Directors</h2>
+            <!-- Executive Team -->
+            <h3 class="sub-section-title">Executive Council</h3>
+            <div class="leadership-grid">
+                <div class="leader-card"><img src="images/leader01.png" alt="CEO" class="leader-image"><h4>Kemboi Hillary</h4><p>CEO & Founder</p></div>
+                <div class="leader-card"><img src="images/leader21.png" alt="CTO" class="leader-image"><h4>Pius Juma</h4><p>Chief Technology Officer</p></div>
+            </div>
+            <!-- Technical Advisory Committee -->
+            <h3 class="sub-section-title">Technical Advisory Board</h3>
+            <div class="leadership-grid">
+                <div class="leader-card"><img src="images/leader51.png" alt="Tech Advisor" class="leader-image"><h4>Ann Othiambo</h4><p>Lead Innovation Advisor</p></div>
+                <div class="leader-card"><img src="images/leader61.png" alt="Senior Engineer" class="leader-image"><h4>Joseph Mutua</h4><p>Senior Solutions Architect</p></div>
+                <div class="leader-card"><img src="images/leader71.png" alt="Data Scientist" class="leader-image"><h4>Kibet Victor</h4><p>Data Science Lead</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h3>Subscribe to Larytech Insights</h3>
+                <p>Get the latest tech trends, case studies, and exclusive offers.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer - updated to Larytech -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="images/LarryTech1.png" alt="Larytech Solution" class="footer-logo" onerror="this.src='https://placehold.co/100x40?text=Larytech'">
+                    <p>Larytech Solution — Bridging innovation and business excellence with next-gen digital ecosystems.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="#services">Services</a></li><li><a href="#membership">Partnership</a></li><li><a href="conduct.html">Contact</a></li></ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul><li><a href="#">Client Portal</a></li><li><a href="#">Project Calculator</a></li><li><a href="#">Whitepapers</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="#">FAQs</a></li></ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +254 712193413</li>
+                        <li><i class="fas fa-envelope"></i> hello@larytech.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 5th Floor, Kalson Towers, Nairobi, Kenya</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2025 Larytech Solution. All rights reserved.</p><p>Empowering digital transformation across Africa</p></div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+    <script src="mains.js"></script>
+</body>
+</html>
